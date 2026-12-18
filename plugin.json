@@ -1,0 +1,17 @@
+{
+  "name": "res-deliberate-practice-30day-curriculum",
+  "displayName": "Designing 30-Day Deliberate Practice Curricula for Rapid Skill Acquisition (Thiết kế giáo trình luyện tập có chủ đích 30 ngày tăng tốc kỹ năng)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/res-deliberate-practice-30day-curriculum",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Designing 30-Day Deliberate Practice Curricula for Rapid Skill Acquisition | Thiết kế giáo trình luyện tập có chủ đích 30 ngày tăng tốc kỹ năng - Xây dựng kế hoạch luyện tập có chủ",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply res-deliberate-practice-30day-curriculum (Thiết kế giáo trình luyện tập có chủ đích 30 ngày tăng tốc kỹ năng) to my current task",
+    "Validate inputs and checklist for res-deliberate-practice-30day-curriculum"
+  ]
+}
